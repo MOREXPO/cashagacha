@@ -1,0 +1,19 @@
+# Java
+backend/target/
+backend/.mvn/
+*.class
+
+# Flutter
+mobile/.dart_tool/
+mobile/.packages
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.metadata
+mobile/pubspec.lock
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.DS_Store
